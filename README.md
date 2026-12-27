@@ -4,7 +4,7 @@ Kode pendamping makalah **"Klasifikasi Emosi Teks Twitter Bahasa Indonesia: Perb
 (Tugas Mini Riset, mata kuliah TIF1347 Kecerdasan Buatan, klaster E: Deep Learning, modalitas teks).
 
 - Penulis: Syahreno Bagus Wiryatama - L200240064, Ilham Putra Rahmadinata- L200240081
-- Notebook Kaggle (publik): [TEMPEL LINK NOTEBOOK KAGGLE]
+- Notebook Kaggle (publik): https://www.kaggle.com/code/ilhamputra410/notebook4356fb7b2b
 
 
 ## Ringkasan
