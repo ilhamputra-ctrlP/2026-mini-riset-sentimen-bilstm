@@ -3,9 +3,9 @@
 Kode pendamping makalah **"Klasifikasi Emosi Teks Twitter Bahasa Indonesia: Perbandingan BiLSTM dan TF-IDF + Logistic Regression"**
 (Tugas Mini Riset, mata kuliah TIF1347 Kecerdasan Buatan, klaster E: Deep Learning, modalitas teks).
 
-- Penulis: [Nama Penulis 1], [Nama Penulis 2], [Nama Penulis 3]
+- Penulis: Syahreno Bagus Wiryatama - L200240064, Ilham Putra Rahmadinata- L200240081
 - Notebook Kaggle (publik): [TEMPEL LINK NOTEBOOK KAGGLE]
-- Makalah: lihat `AI2026_Kelompok<No>_<JudulSingkat>.pdf`
+
 
 ## Ringkasan
 
@@ -29,14 +29,13 @@ Pada dataset ini baseline klasik mengungguli BiLSTM. Analisis lengkap ada di mak
 
 - **Indonesian Twitter Emotion Dataset** (Kaggle, uploader: wahyuikbalmaulana), https://www.kaggle.com/datasets/wahyuikbalmaulana/indonesian-twitter-emotion-dataset.
 - Sesuai dengan korpus EmoT: M. S. Saputri, R. Mahendra, dan M. Adriani, IALP 2018 (4.403 tweet; 4.389 tweet setelah pembersihan dan penghapusan duplikat).
-- Lisensi: [LISENSI DARI HALAMAN DATASET KAGGLE].
-- Dataset **tidak disertakan** di repositori ini. Tambahkan dari Kaggle saat menjalankan notebook (lihat di bawah).
+- Lisensi: CC BY-NC-SA 4.0
 
 ## Cara mereproduksi (Kaggle, direkomendasikan)
 
 1. Buka halaman dataset di Kaggle, klik **New Notebook** (dataset otomatis terpasang di `/kaggle/input`).
    Alternatif: buat notebook baru lalu **Add Input** dan pilih dataset tersebut.
-2. Impor `notebook_emosi_bilstm.ipynb` (File → Import Notebook), atau salin sel-selnya.
+2. Impor `notebook_emosi_bilstm.ipynb_v2` (File → Import Notebook), atau salin sel-selnya.
 3. Di panel kanan, aktifkan **Accelerator: GPU T4**. Tidak perlu internet dan tidak perlu `pip install` (semua pustaka sudah ada di Kaggle).
 4. Di sel konfigurasi, biarkan `DATA_PATH`, `TEXT_COL`, dan `LABEL_COL` bernilai `"AUTO"`.
    Jika deteksi otomatis salah, isi manual, misalnya `DATA_PATH = "/kaggle/input/<nama-dataset>/<file>.csv"`.
@@ -80,8 +79,5 @@ Angka dapat berbeda sedikit pada versi pustaka atau perangkat keras yang berbeda
 Claude (Anthropic) digunakan untuk membantu menyusun kerangka, menulis dan men-debug kode, serta menyunting bahasa.
 Seluruh eksperimen dijalankan oleh penulis, dan semua hasil, analisis, serta referensi diperiksa oleh penulis.
 
-## Sitasi
-
-Jika memakai kode ini, silakan kutip makalah di atas dan korpus EmoT:
 
 > M. S. Saputri, R. Mahendra, dan M. Adriani, "Emotion classification on Indonesian Twitter dataset," in Proc. Int. Conf. Asian Lang. Process. (IALP), 2018, pp. 90–95.
